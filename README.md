@@ -16,7 +16,7 @@
 | Project | Description |
 |---|---|
 | 🫀 Cardiac EP ML | Deep learning classification of optical mapping waveforms — healthy vs pathological cardiac tissue. Warwick Medical School. |
-| 🏋️ MacroRanked | AI-powered fitness app with computer vision macro tracking and gamified social features. Launching Q4 2026. |
+| 🏋️ MacroRanked | AI-powered fitness app with computer vision macro tracking and gamified social features. |
 | 🍽️ Food Recognition AI | ResNet-50 transfer learning on Food-101 — 9-recipe ablation study from 65.6% → 88.9% accuracy. Paper + public API incoming. |
 | ⚽ World Cup Predictor | ML model predicting FIFA World Cup 2026 knockout outcomes in real time using live tournament data. |
 | 🧠 Atlas | Modular personal AI OS — LLM agents, RAG, semantic memory, local inference. |

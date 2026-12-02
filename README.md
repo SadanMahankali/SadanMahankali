@@ -1,6 +1,5 @@
 ## Hi, I'm Sadan! 👋
 
-🚀 Co-founder of **MacroRanked** — an AI-powered fitness platform using computer vision to estimate calories from food images, built with React Native, FastAPI and Supabase.<br>
 🫀 Exploring cardiac electrophysiology research at Warwick Medical School, attending research meetings and developing my understanding of optical mapping, cardiac electrophysiology and potential ML applications.<br>
 🧠 Building **Atlas**, a modular personal AI system exploring multi-agent LLM architectures, semantic memory, RAG and local inference. Current prototype includes the core architecture, with further development planned as infrastructure becomes available.<br>
 🍽️ Researching **computer vision for food recognition** using transfer learning and ResNet-50, including a full ablation study across 9 training recipes on Food-101 (101 classes, 75,750 images).<br>
@@ -16,10 +15,10 @@
 | Project | Description |
 |---|---|
 | 🫀 Cardiac EP ML | Deep learning classification of optical mapping waveforms — healthy vs pathological cardiac tissue. Warwick Medical School. |
-| 🏋️ MacroRanked | AI-powered fitness app with computer vision macro tracking and gamified social features. |
 | 🍽️ Food Recognition AI | ResNet-50 transfer learning on Food-101 — 9-recipe ablation study from 65.6% → 88.9% accuracy. Paper + public API incoming. |
 | ⚽ World Cup Predictor | ML model predicting FIFA World Cup 2026 knockout outcomes in real time using live tournament data. |
 | 🧠 Atlas | Modular personal AI OS — LLM agents, RAG, semantic memory, local inference. |
+| 🏋️ MacroRanked | Previous project: AI-powered fitness platform featuring computer vision food recognition, macro tracking and gamified social features. No longer actively developed. |
 
 ## 🌐 Socials
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sadan_m77) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Sadan-Mahankali) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@routineclient) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/RoutineClient) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@SadanMahankali) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sadanmahankali@gmail.com) 
